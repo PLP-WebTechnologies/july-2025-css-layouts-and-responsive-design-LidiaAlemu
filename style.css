@@ -111,3 +111,10 @@ body {
     margin: 0.5rem 0;
     color: #b02a54;
 }
+
+.site-footer {
+    text-align: center;
+    padding: 1rem;
+    background: #f8d7da;
+    font-size: 0.9rem;
+}
