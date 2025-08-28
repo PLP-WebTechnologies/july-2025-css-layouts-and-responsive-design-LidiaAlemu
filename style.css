@@ -15,3 +15,36 @@ body {
     grid-template-rows: auto auto 1fr auto;
     min-height: 100vh;
 }
+
+.site-header {
+    text-align: center;
+    padding: 1.5rem;
+    background: #f8d7da;
+}
+
+.site-header h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.site-nav {
+    background: #d6336c;
+}
+
+.site-nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+.site-nav li a {
+    display: block;
+    padding: 1rem;
+    color: white;
+    text-decoration: none;
+}
+
+.site-nav li a:hover {
+    background: #b02a54;
+}
