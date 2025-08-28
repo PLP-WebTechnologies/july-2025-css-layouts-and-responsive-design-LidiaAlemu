@@ -82,3 +82,32 @@ body {
 .sidebar li a:hover {
     text-decoration: underline;
 }
+
+.products h2 {
+    margin-bottom: 1rem;
+}
+
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.product-card {
+    flex: 1 1 calc(33.333% - 1rem);
+    background: #ffe6ea;
+    padding: 1rem;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+}
+
+.product-card h3 {
+    margin: 0.5rem 0;
+    color: #b02a54;
+}
