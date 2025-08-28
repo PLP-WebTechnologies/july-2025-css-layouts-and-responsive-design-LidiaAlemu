@@ -118,3 +118,29 @@ body {
     background: #f8d7da;
     font-size: 0.9rem;
 }
+
+@media (max-width: 1024px) {
+
+    .site-main {
+        grid-template-columns: 200px 1fr;
+    }
+
+    .product-card {
+        flex: 1 1 calc(50% - 1rem);
+    }
+}
+
+@media (max-width: 768px) {
+
+    .site-main {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        order: 2; /* Push sidebar below products on mobile */
+    }
+
+    .product-card {
+        flex: 1 1 100%;
+    }
+}
